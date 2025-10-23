@@ -1,0 +1,1 @@
+cl -nologo -O2 win_app.cpp -Fespranimator -link user32.lib d2d1.lib dwrite.lib ole32.lib comdlg32.lib
